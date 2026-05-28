@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import AddQuest from "./AddQuest";
+
 
 function App() {
+  
+  function saveAddQuest(title){
+    console.log(title);
+  }
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+   <div className="flex h-screen justify-center items-center">
+    <div className='card w-[80%] lg:w-[50%] h-[70%] shadow-md rounded-sm transform ease-out durations-300 items-center p-10 gap-5'>
+      <h1 className='text-x1 font-work font-bold w-fit text-center'>
+        Quest To Do
+      </h1>
+      <AddQuest saveAddQuest={saveAddQuest}/>
     </div>
-  );
+
+
+  </div>);
+ 
 }
 
 export default App;
